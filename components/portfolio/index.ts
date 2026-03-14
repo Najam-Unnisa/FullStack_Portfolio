@@ -1,0 +1,8 @@
+export { Navbar } from "./navbar"
+export { Hero } from "./hero"
+export { Skills } from "./skills"
+export { Projects } from "./projects"
+export { Experience } from "./experience"
+export { Education } from "./education"
+export { Contact } from "./contact"
+export { Footer } from "./footer"
